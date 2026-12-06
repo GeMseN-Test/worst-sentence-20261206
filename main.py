@@ -9,8 +9,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "test_checkout_total passes because you mocked calculate_total, "
-    "so all this PR really proves is that your mock can add."
+    "This 150-line date helper is impressive, mostly because "
+    "utils/formatDate.ts already does it in nine lines — including "
+    "February 29, which yours just broke."
 )
 
 
